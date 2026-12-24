@@ -111,6 +111,18 @@ make e2e                          # Playwright suite with screenshot/video galle
 [`ARCHITECTURE.md`](ARCHITECTURE.md) has the topology and call patterns;
 [`docs/HANDBOOK.md`](docs/HANDBOOK.md) is the single-file operator manual.
 
+## Agent skill (v2.4.0)
+
+Use BSS-CLI from a compatible external AI agent with the portable, Apache-2.0
+[operator skill](skills/bss-cli-operator/SKILL.md), also available free on
+[Agensi](https://www.agensi.io/skills/bss-cli-telco-operator).
+
+It uses your existing installed `bss` CLI and your own deployed backend. The
+skill covers catalog comparison, customer and subscription inspection, support
+cases, order and provisioning diagnostics, and two explicitly approved CRM
+writes. It is not an installer, hosted BSS, or replacement for service policy.
+Install and configure BSS-CLI independently using the quick start above.
+
 ## Documentation
 
 - [`docs/HANDBOOK.md`](docs/HANDBOOK.md) — operator handbook: setup, env vars, providers, features, runbooks
